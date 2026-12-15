@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>22 • A Vintage Blue Birthday Scrapbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Special+Elite&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+  <canvas id="midnight-confetti-canvas" aria-hidden="true"></canvas>
+
+  <header id="top-bar" class="top-bar hidden">
+    <div class="top-bar-inner">
+      <a href="#/dashboard" class="brand-mark" id="nav-home-link">
+        <span class="wax-mini" aria-hidden="true">22</span>
+        <span class="brand-title">25 Dec 2026 • Scrapbook</span>
+      </a>
+      <div class="top-controls">
+        <div id="bg-music-widget" class="music-pill" role="region" aria-label="Background music player">
+          <button type="button" id="bg-music-toggle" class="icon-btn" aria-label="Play or pause background music" title="Play / Pause Music">
+            <span id="bg-music-icon">▶</span>
+          </button>
+          <span id="bg-music-title" class="music-title">Soft Melody</span>
+          <input type="range" id="bg-music-vol" min="0" max="1" step="0.05" value="0.4" aria-label="Background music volume" />
+        </div>
+        <a href="#/welcome" class="nav-pill" id="nav-welcome">Welcome</a>
+        <a href="#/dashboard" class="nav-pill" id="nav-dashboard">21 Surprises</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="app-root" class="app-root" tabindex="-1">
+    <div class="loading-scrapbook">
+      <div class="wax-seal-pulse">22</div>
+      <p class="typewriter">Opening your scrapbook...</p>
+    </div>
+  </main>
+
+  <audio id="bg-audio-el" loop preload="none"></audio>
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script src="/vercel-shim.js"></script>
+  <script src="/surprises.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
