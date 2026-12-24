@@ -346,10 +346,10 @@
                 ? `<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:4px;margin-bottom:0.75rem;border:1px solid var(--dusty-blue);"><iframe src="https://www.youtube.com/embed/${esc(s.youtube_id)}?rel=0" title="${esc(s.song_title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"></iframe></div>`
                 : ""}
               ${s.audio_url
-                ? `<div style="margin-bottom:0.75rem;"><audio controls playsinline preload="auto" src="${esc(s.audio_url)}" style="width:100%;"></audio></div>`
+                ? `<div style="margin-bottom:0.75rem;"><audio controls playsinline preload="metadata" src="${esc(s.audio_url)}" style="width:100%;" onerror="this.parentElement.style.display='none'"></audio></div>`
                 : ""}
               ${s.youtube_url
-                ? `<div style="margin-bottom:1rem;"><a href="${esc(s.youtube_url)}" target="_blank" rel="noopener" class="btn-small" style="display:inline-block;background:var(--navy);color:var(--cream);text-decoration:none;border-radius:4px;padding:0.4rem 0.85rem;font-size:0.85rem;">🎵 Listen on YouTube</a></div>`
+                ? `<div style="margin-bottom:1rem;"><a href="${esc(s.youtube_url)}" target="_blank" rel="noopener" class="btn-small" style="display:inline-block;background:var(--navy);color:var(--cream);text-decoration:none;border-radius:4px;padding:0.4rem 0.85rem;font-size:0.85rem;">🎵 Watch / Listen on YouTube</a></div>`
                 : ""}
               <div class="paper-lined"><p class="hand" style="font-size:1.4rem;margin:0;">${multi(tpl(s.message))}</p></div>
             </div>
