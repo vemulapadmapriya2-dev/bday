@@ -361,7 +361,7 @@
 
     // 18: 5 Star Interactive Animated Chocolate Reveal
     if (id === 18) {
-      const barSpriteUrl = "/places/fivestar-bar.png";
+      const barSpriteUrl = "/places/1000354334.jpg";
       root.innerHTML = `
         <article class="paper-panel" id="s18-stage" style="
           background:radial-gradient(circle at 50% 35%, #fffdf7 0%, #f5efe3 100%);
